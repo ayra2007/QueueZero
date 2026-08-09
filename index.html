@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueueZero | Know the queue before you join it</title>
+<meta name="description" content="QueueZero helps people check crowd levels and estimated waiting times before visiting service locations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#home"><span>Q</span> QueueZero</a>
+  <nav><a href="#explore">Explore</a><a href="#report">Report</a><a href="#analytics">Analytics</a></nav>
+  <a class="navBtn" href="#report">Report Queue</a>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <div class="eyebrow">SMART CROWD INTELLIGENCE</div>
+    <h1>Know the queue<br><em>before you join it.</em></h1>
+    <p>Check crowd levels, estimated waiting time and the best time to visit — using recent community reports.</p>
+    <div class="actions"><a class="btn primary" href="#explore">Check Crowd →</a><a class="btn secondary" href="#report">Report a Queue</a></div>
+    <div class="mini"><div><b id="locationCount">8</b><small>locations tracked</small></div><div><b id="reportCount">24</b><small>community reports</small></div><div><b>24/7</b><small>updates</small></div></div>
+  </div>
+  <div class="heroPanel">
+    <div class="live">● LIVE CROWD STATUS <small>Updated now</small></div>
+    <div class="place"><div class="icon">🏫</div><div><small>Campus</small><h3>Admin Office</h3></div><strong class="moderate">Moderate</strong></div>
+    <p class="label">Estimated wait</p><div class="big">18–22 <small>min</small></div>
+    <div class="meter"><i style="width:58%"></i></div>
+    <div class="foot"><span>👥 14 waiting</span><span>12 recent reports</span></div>
+  </div>
+</section>
+
+<section id="explore" class="section">
+  <div class="heading"><div><div class="eyebrow">EXPLORE</div><h2>What's the crowd like?</h2><p>Choose a place and make a smarter decision.</p></div><div class="search">⌕ <input id="search" placeholder="Search locations..."></div></div>
+  <div id="chips" class="chips"><button class="active" data-cat="All">All</button><button data-cat="College">College</button><button data-cat="Clinic">Clinic</button><button data-cat="Canteen">Canteen</button><button data-cat="Bank">Bank</button><button data-cat="Public Service">Public Service</button></div>
+  <div id="cards" class="cards"></div>
+</section>
+
+<section id="report" class="section report">
+  <div class="reportText"><div class="eyebrow">COMMUNITY POWERED</div><h2>See a queue?<br><em>Help someone skip it.</em></h2><p>A quick report helps the next person decide when to visit. No account is needed.</p><div class="impact"><div><b id="todayReports">0</b><small>reports added today</small></div><div><b>~18 min</b><small>average wait tracked</small></div></div></div>
+  <form id="reportForm" class="form">
+    <h3>Report current queue</h3>
+    <label>Location<select id="location" required></select></label>
+    <div class="grid2"><label>People waiting<input id="people" type="number" min="0" max="500" required placeholder="e.g. 15"></label><label>Estimated wait<input id="wait" type="number" min="0" max="300" required placeholder="minutes"></label></div>
+    <label>Crowd level<select id="crowd" required><option value="Low">🟢 Low</option><option value="Moderate">🟠 Moderate</option><option value="High">🔴 High</option></select></label>
+    <label>Quick note <span>(optional)</span><textarea id="note" rows="3" placeholder="Anything visitors should know?"></textarea></label>
+    <button class="btn primary full" type="submit">Submit Live Report →</button>
+    <div id="success" class="success">✓ Report added. Thanks for helping the next visitor!</div>
+  </form>
+</section>
+
+<section id="analytics" class="section analytics">
+  <div class="eyebrow">SMART INSIGHT</div><h2>When should you visit?</h2><p>QueueZero turns community reports into simple visit recommendations.</p>
+  <div class="chart"><div class="barcol"><i style="height:30%"></i><span>9 AM</span></div><div class="barcol"><i style="height:48%"></i><span>11 AM</span></div><div class="barcol"><i style="height:82%"></i><span>1 PM</span></div><div class="barcol"><i style="height:64%"></i><span>3 PM</span></div><div class="barcol"><i style="height:38%"></i><span>5 PM</span></div></div>
+  <div class="insight"><span>💡</span><div><b>Best time to visit today: 3:00–5:00 PM</b><p>Historically, this period has lower crowd levels for the selected sample locations.</p></div></div>
+</section>
+</main>
+
+<footer><b>QueueZero</b><span>Know the queue before you join it.</span><span>Hack Devengers 1.0 · Open Innovation</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
